@@ -1,15 +1,15 @@
 # Predicting Flight Arrival Delays 
-**Class:** DATA 3461 Machine Learning, Fall 2026
-**Department:** Data Science, University of Texas at Arlington
-**Team:** Clarissa Terones Bejar and Heeva Movaghar  
+**Class:** DATA 3461 Machine Learning, Fall 2026  
+**Department:** Data Science, University of Texas at Arlington  
+**Team:** Clarissa Terones Bejar and Heeva Movaghar   
 
 ---
-**Data Set:** US Flight Delays and Cancellations 2025-2026
-**Source:** Kaggle (samuelpombourcq)
-https://www.kaggle.com/datasets/samuelpombourcq/us-flight-delays-and-cancellations-2025-2026
+**Data Set:** US Flight Delays and Cancellations 2025-2026  
+**Source:** Kaggle (samuelpombourcq)  
+https://www.kaggle.com/datasets/samuelpombourcq/us-flight-delays-and-cancellations-2025-2026  
 
 ---
-**About:** This dataset has records of US domestic flights from January 2025 to August 2026, including schedules, airlines, airports, delays, and cancellations. We use it to study flight reliability and to predict late arrivals.
+**About:** This dataset has records of US domestic flights from January 2025 to August 2026, including schedules, airlines, airports, delays, and cancellations. We use it to study flight reliability and to predict late arrivals.  
 
 | Item | Value |
 |---|---|
